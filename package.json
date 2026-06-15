@@ -1,0 +1,15 @@
+{
+  "name": "ado-missing-acceptance-criteria",
+  "version": "1.0.0",
+  "description": "Playwright automation that finds Azure DevOps user stories missing Acceptance Criteria in a sprint and emails the report via Microsoft 365.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dry-run": "node src/index.js --dry-run"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.15",
+    "playwright": "^1.48.0"
+  }
+}
